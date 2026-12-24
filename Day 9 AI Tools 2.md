@@ -1,8 +1,6 @@
 # Day 9: AI Tools 2 (Research and Analysis Tools)
 
-**21 June.** Revision notes on Perplexity, NotebookLM, Julius and AI note-takers, in simple words with real-world examples.
-
-> **How to read these notes:** sections 1 to 9 follow the class outline. The "Extra" Perplexity section, "Also covered in class" and "Tool chooser" add useful material from the session that was not on the outline. Plans, limits and prices change often, so verify them live.
+**21 June.** Revision notes on Perplexity, NotebookLM, Julius and AI note-takers
 
 ---
 
