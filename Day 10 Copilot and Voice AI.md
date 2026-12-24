@@ -1,6 +1,6 @@
 # Day 10: Microsoft Copilot and Voice AI Agents
 
-**27 June (AI Tools + Automation, chatbot creation).** Revision notes in simple words, with real-world examples.
+**27 June (AI Tools + Automation, chatbot creation).**
 
 ---
 
