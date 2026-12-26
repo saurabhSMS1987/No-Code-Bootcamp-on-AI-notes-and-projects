@@ -341,7 +341,7 @@ flowchart TD
 
 ---
 
-## Also covered in class (not on the outline)
+## Also covered in class
 
 ### Why a real project takes weeks, not minutes
 - The instructor has been working with a client for about **2 months** to deploy a voice agent, even though the demo took minutes.
