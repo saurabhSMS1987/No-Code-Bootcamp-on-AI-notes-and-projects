@@ -341,7 +341,7 @@ flowchart TD
 
 ---
 
-## Also covered in class (not on the outline)
+## Also covered in class
 
 ### Why a real project takes weeks, not minutes
 - The instructor has been working with a client for about **2 months** to deploy a voice agent, even though the demo took minutes.
@@ -362,21 +362,6 @@ An **API** is a way for one piece of software to ask another to do something, li
 - Automations need a **trigger**. You can start one **manually**, from an **app event** (Excel, Google Sheets, a CRM such as Salesforce), or with a **webhook**.
 - A **webhook is like a phone number for your automation.** Anything that sends data to that address starts the workflow. It is useful when your app is custom-built or not supported directly.
 - CRM is not required. You choose the trigger. This returns in the n8n classes, and Vapi can connect to n8n.
-
-### Handling big data
-When you connect a database, **don't send huge result sets (such as 1 lakh rows) to the AI**. It is expensive, and with many users the bill grows fast. The agent has to be set up to handle large results sensibly. This links back to how Julius works with code (Day 9).
-
-### Quick answers from class
-- **Can I move a Vapi assistant to Bolna?** No. They are just instructions, so copy the prompt and rebuild.
-- **Can Lovable use the calendar and tools?** No. The tools live in **Vapi**. Lovable only shows the voice button.
-- **A chatbot instead of voice?** Yes, it is possible and often cheaper. Voice was shown as the next step up.
-- **Vapi pricing:** pay-as-you-go with about **$10 free credit** to start (as said in class).
-- **Unpublish an assistant?** You can delete it or duplicate it first.
-- **Is the Lovable site permanent?** It stays online while the platform runs. Treat it as a hosted site, and add a custom domain if it matters.
-- **Copilot (recap from last class):** Copilot is the corporate AI inside Outlook, Word, Excel, PowerPoint and Teams. It can also create images and infographics from its library. Your company decides what you get.
-
-### What comes next
-Images and video tools, then agents and automation (about 2 to 3 classes with n8n), then a project. Hosting, domains, backend and MCP and APIs will be taught in steps.
 
 ---
 
