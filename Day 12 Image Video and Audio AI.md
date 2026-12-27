@@ -351,35 +351,6 @@ flowchart TD
 
 ---
 
-## Also covered in class (not on the outline)
-
-### Website builders recap (Day 11)
-- **Lovable, Bolt, v0 by Vercel, Replit, Firebase Studio, Base44 and others** all do the same thing: you describe the site, and AI writes the code behind the scenes. Pick the one that gives you the most free credits (Lovable was the most common).
-- **v0 example shown:** a free plan with about 5 dollars of monthly credits, deploy to Vercel, a visual design mode, GitHub sync and a daily message limit.
-- You can ask any of them for a **light or dark mode** in plain words.
-- **Post your project on LinkedIn with a short story**, not just a link.
-
-### Making presentations with Claude costs a lot of tokens
-- **Question:** a marketer on the free Claude plan used a project with brand guidelines and a slide template, but Claude re-read the template every time and used up the limit.
-- **Answer from class:**
-  - Slides are built by **writing code**, which is always expensive.
-  - **Free plans give very little usage.** The Pro plan (about 20 dollars) gives much more.
-  - Try making a **skill that stores the template inside it**, so Claude doesn't re-read everything. It will still read the template each time, but it may save effort.
-  - A slide tool (like **Gamma**, coming in the automation part) can be easier for decks.
-
-### Vapi: sharing a public link can drain your credits (follow-up from Day 11)
-- A voice agent on a public page spends **your** credits for every visitor. Limiting call length does not stop someone from opening the page again in a private window.
-- **A fix suggested in class:** in Vapi's API keys, a public key can be limited to **allowed URLs (origins)**, so only your website can use it. The instructor had not tested this, so try it and check.
-- Otherwise, **add credits**, or move to your own setup later.
-
-### What comes next
-- **The next classes are on automation:** n8n and Claude first, plus Make, Zapier and Power Automate. The instructor will teach it from first principles, including **RAG and MCP**.
-- **Why automation matters here:** pressing buttons in each tool by hand never scales. Things like auto-replying to comments or auto-posting content need an automation behind them.
-- **After that: building products** (vibe coding, database, backend, front end, hosting) as the final part.
-- **The course is planned to finish in August**, and some classes may run up to 3 hours.
-
----
-
 ## Which tool for what
 
 | Need | Tool |
